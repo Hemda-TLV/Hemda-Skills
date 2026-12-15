@@ -8,7 +8,7 @@
 
 | כלי | מה מורידים | איך |
 | --- | --- | --- |
-| קלוד | [exercise-sheet.zip](https://github.com/lior-hemda/Hemda-Skills/raw/main/downloads/exercise-sheet.zip) | לחיצה על הקישור מורידה את הקובץ |
+| קלוד | [exercise-sheet.zip](https://github.com/lior-hemda/Hemda-Skills/releases/download/skills/exercise-sheet.zip) | לחיצה על הקישור מורידה את הקובץ |
 | ג'מיני | [SKILL.md](https://github.com/lior-hemda/Hemda-Skills/blob/main/exercise-sheet/SKILL.md) | בעמוד הקובץ לוחצים על סמל ההורדה (Download raw file) בצד ימין למעלה |
 
 ## לפני שמתקינים

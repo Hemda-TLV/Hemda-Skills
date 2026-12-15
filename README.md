@@ -21,3 +21,11 @@
 - **ג'מיני:** מורידים את `SKILL.md` של הסקיל, ובאתר gemini.google.com, בעמוד הסקילים, בוחרים יצירה ואז העלאה, ומעלים אותו.
 
 הפרטים לכל סקיל נמצאים בדף שלו.
+
+## הוספת סקיל חדש
+
+1. יוצרים תיקייה בשם הסקיל, ובתוכה `SKILL.md` ו-`README.md` עם הסבר, הורדה, התקנה והפעלה.
+2. מוסיפים שורה לטבלת הסקילים למעלה.
+
+אין צורך לארוז את הסקיל. אחרי כל שינוי בענף הראשי, פעולה אוטומטית אורזת כל תיקייה שיש בה `SKILL.md` לקובץ zip, בלי ה-README, ומפרסמת אותו ב-[Releases](https://github.com/lior-hemda/Hemda-Skills/releases/tag/skills). קישור ההורדה של סקיל בשם `my-skill` הוא:
+`https://github.com/lior-hemda/Hemda-Skills/releases/download/skills/my-skill.zip`

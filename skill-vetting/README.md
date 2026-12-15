@@ -8,7 +8,7 @@
 
 | כלי | מה מורידים | איך |
 | --- | --- | --- |
-| קלוד | [skill-vetting.zip](https://github.com/lior-hemda/Hemda-Skills/raw/main/downloads/skill-vetting.zip) | לחיצה על הקישור מורידה את הקובץ |
+| קלוד | [skill-vetting.zip](https://github.com/lior-hemda/Hemda-Skills/releases/download/skills/skill-vetting.zip) | לחיצה על הקישור מורידה את הקובץ |
 
 ## לפני שמתקינים
 

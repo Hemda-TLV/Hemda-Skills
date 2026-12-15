@@ -1,0 +1,48 @@
+# Packages every skill folder (any top-level folder with a SKILL.md) as a zip
+# and publishes the zips to the "skills" release, so the download links in the
+# READMEs always point to the current version. README.md files are left out of
+# the zips: they are for people browsing the repo, not for Claude.
+name: Package skills
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: package-skills
+  cancel-in-progress: false
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Package each skill
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          for skill_md in */SKILL.md; do
+            dir="${skill_md%/SKILL.md}"
+            zip -X -r "dist/$dir.zip" "$dir" -x "$dir/README.md"
+          done
+          ls -l dist
+
+      - name: Publish to the "skills" release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if ! gh release view skills >/dev/null 2>&1; then
+            gh release create skills --target "$GITHUB_SHA" --title "Skills" \
+              --notes "קובצי zip של הסקילים להתקנה בקלוד. הקבצים נבנים מחדש אוטומטית בכל שינוי בריפו."
+          fi
+          gh release upload skills dist/*.zip --clobber
+          # Remove zips of skills that no longer exist in the repo.
+          gh release view skills --json assets --jq '.assets[].name' | while read -r asset; do
+            [ -f "dist/$asset" ] || gh release delete-asset skills "$asset" -y
+          done
