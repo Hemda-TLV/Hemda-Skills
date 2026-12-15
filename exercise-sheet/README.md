@@ -17,7 +17,7 @@
 
 ## התקנה
 
-- **קלוד:** בהגדרות, בעמוד הסקילים, מעלים את `exercise-sheet.zip`.
+- **קלוד:** בעמוד Plugins (בסרגל הצד, או [claude.ai/plugins](https://claude.ai/plugins)) לוחצים Add ← Upload skill (אם אין אפשרות כזו: Upload plugin), ובוחרים את `exercise-sheet.zip`.
 - **ג'מיני:** באתר gemini.google.com, בעמוד הסקילים, בוחרים יצירה ואז העלאה, ומעלים את `SKILL.md`.
 
 ## הפעלה

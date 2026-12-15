@@ -16,7 +16,7 @@
 
 ## התקנה
 
-- **קלוד:** בהגדרות, בעמוד הסקילים, מעלים את `skill-vetting.zip`.
+- **קלוד:** בעמוד Plugins (בסרגל הצד, או [claude.ai/plugins](https://claude.ai/plugins)) לוחצים Add ← Upload skill (אם אין אפשרות כזו: Upload plugin), ובוחרים את `skill-vetting.zip`.
 
 ## הפעלה
 
