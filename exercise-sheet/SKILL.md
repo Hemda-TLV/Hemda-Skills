@@ -2,6 +2,9 @@
 name: exercise-sheet
 description: Builds a leveled practice worksheet in physics or chemistry on a topic the teacher gives, with final answers for students and a teacher version. Use ONLY when the user explicitly invokes this skill by name (exercise-sheet). Never trigger it on your own, even for requests about exercises or worksheets.
 disable-model-invocation: true
+metadata:
+  author: "Lior Yosub"
+  contact: "lior@hemda.org.il"
 ---
 
 ## Language

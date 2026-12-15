@@ -1,6 +1,9 @@
 ---
 name: "skill-vetting"
 description: "Vet an external or third-party Claude skill before installing it: staged safety and usefulness pipeline (static scan, isolated review, canary sandbox, A/B evals) with a red/yellow/green report."
+metadata:
+  author: "Lior Yosub"
+  contact: "lior@hemda.org.il"
 ---
 
 # Skill vetting pipeline
